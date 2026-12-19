@@ -3,37 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PE Equity Check Dashboard — Team Thunderbolt</title>
+  <title>PE Activity Toolkit &amp; Effort Record</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
       <div>
-        <p class="eyebrow">Team Thunderbolt · PROJ/TS5320</p>
-        <h1>PE Equity Check Dashboard</h1>
+        <p class="kicker">Team Thunderbolt · PROJ/TS5327</p>
+        <h1>PE Activity Toolkit &amp; Effort Record</h1>
       </div>
-      <span class="badge-sim">Simulated aggregate sample data</span>
+      <span class="pill">Simulated class records · No rankings</span>
     </div>
-    <nav class="nav-bar" aria-label="Main navigation">
-      <div class="container nav-links">
-        <a href="#/dashboard" data-route="dashboard">Dashboard</a>
-        <a href="#/activities" data-route="activities">Activities</a>
-        <a href="#/wellbeing" data-route="wellbeing">Wellbeing</a>
-        <a href="#/input" data-route="input">Student Input</a>
-        <a href="#/admin" data-route="admin">Admin Editing</a>
+    <nav class="nav" aria-label="Toolkit navigation">
+      <div class="wrap nav-row">
+        <button class="nav-btn active" data-view="toolkit" type="button">Activity Toolkit</button>
+        <button class="nav-btn" data-view="effort" type="button">Effort &amp; Teamwork Record</button>
       </div>
     </nav>
   </header>
 
-  <main id="app" class="container main-content" aria-live="polite"></main>
+  <main id="app" class="wrap main"></main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p><strong>Privacy rule:</strong> Simulated aggregate sample data only (Grades 6–9). No names, student IDs, emails, or photos are collected. Groups smaller than 5 are suppressed.</p>
+  <footer class="footer">
+    <div class="wrap">
+      Class-level recognition only (Effort, Improvement, Teamwork). No student names, IDs, scores, or individual comparisons.
     </div>
   </footer>
 
-  <script type="module" src="app.js"></script>
+  <script type="module" src="toolkitApp.js"></script>
 </body>
 </html>
