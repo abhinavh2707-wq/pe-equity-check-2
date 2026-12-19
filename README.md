@@ -12,3 +12,4 @@ Ready-to-deploy **GitHub Pages** site with editable content (`contentStore.js`) 
 2. Upload `index.html`, `styles.css`, `contentStore.js`, and `app.js` to the root of the repo.
 3. Go to **Settings → Pages → Build and deployment → Source: Deploy from a branch**, pick `main` / `/ (root)`, and click **Save**.
 4. Your live link will be `https://<your-username>.github.io/pe-equity-check/`.
+Added PE Activity Toolkit & Effort Record (toolkitData.js, toolkitApp.js, Grades 1-10 adaptations, class-level effort log).
